@@ -1,0 +1,259 @@
+/*--------------------------------------------------------------------- 
+File Name: responsive.css 
+---------------------------------------------------------------------*/
+
+@media (min-width: 992px) and (max-width: 1199px) {
+    .navigation.navbar-dark .navbar-nav .nav-link {
+        padding: 15px 26px;
+    }
+    .relative h3 {
+        padding-bottom: 25px;
+    }
+    .about {
+        padding: 90px 0;
+    }
+    ul.social_icon li {
+    margin: 0 0px;
+    }
+    ul.social_icon li a {
+        width: 28px;
+        line-height: 28px;
+        height: 28px;
+    }
+    ul.social_icon li a i {
+        font-size: 16px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .header {
+        padding: 27px 10px;
+    }
+    .navigation.navbar-dark .navbar-nav .nav-link {
+        padding: 7px 14px;
+        font-size: 16px;
+    }
+    .relative h3 {
+        padding-bottom: 25px;
+        padding-top: 29px;
+        font-size: 61px;
+        line-height: 75px;
+    }
+    .about {
+        padding: 90px 0;
+    }
+    .test_box {
+        padding: 0 10px 40px 10px;
+    }
+    .white_bg {
+        margin: 0;
+    }
+    .border_left {
+        padding-left: 20px;
+    }
+    .newsl {
+        font-size: 12px;
+    }
+    ul.fullink li a {
+        font-size: 16px;
+    }
+    ul.social_icon {
+        padding-top: 15px;
+    }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+    .header {
+        padding: 31px 15px;
+        box-shadow: 0 0 10px darkgreen;
+        margin-bottom: 11px;
+    }
+    .board {
+        max-width: inherit;
+    }
+    .banner_img {
+        padding-right: 0px;
+    }
+    .about .titlepage {
+        max-width: inherit;
+    }
+    .about_img {
+        margin-top: 30px;
+    }
+    .testimonial {
+        padding: 90px 0 120px 0;
+    }
+    .test_box,
+    .white_bg {
+        margin-bottom: 80px !important;
+    }
+    #myCarousel a.carousel-control-next,
+    #myCarousel a.carousel-control-prev {
+        top: 100%;
+    }
+    .border_left {
+        border-left: inherit;
+        padding-left: 0px;
+    }
+    ul.social_icon {
+        padding-top: 15px;
+    }
+    .main_form .send_btn {
+        margin-bottom: 30px;
+    }
+    .navigation.navbar {
+        float: right;
+        display: inherit !important;
+        padding: 0;
+        width: 100%;
+    }
+    .navigation .navbar-collapse {
+        background: white;
+        padding: 20px;
+        margin-top: 29px;
+        position: absolute;
+        width: 100%;
+        z-index: 999;
+    }
+    .navigation.navbar-dark .navbar-nav .nav-link {
+        padding: 10px 0;
+        color: black;
+        text-align: center;
+    }
+    .navigation.navbar-dark .navbar-toggler {
+        border: inherit;
+        float: right;
+        padding: 0;
+        width: 100%;
+        outline: inherit;
+        margin-top: -37px;
+    }
+    .navigation.navbar-dark .navbar-toggler-icon {
+        background: url(../images/menu_icon.png);
+        background-repeat: no-repeat;
+        width: 48px;
+        float: right;
+    }
+}
+
+@media (max-width: 575px) {
+    .header {
+        padding: 27px 5px;
+        box-shadow: 0 0 10px darkgreen;
+        margin-bottom: 11px;
+    }
+    .board {
+        max-width: inherit;
+    }
+    .relative h3 {
+        line-height: 80px;
+        font-size: 60px;
+    }
+    .banner_img {
+        padding-right: 0px;
+        margin-top: 20px;
+    }
+    .slider_main .carousel-inner {
+        padding-top: 80px;
+    }
+    .logo {
+        float: left;
+    }
+    .about_img {
+        margin-top: 30px;
+    }
+    .about_img figure img {
+        margin-bottom: -4px;
+    }
+    .titlepage h2 {
+        line-height: 57px;
+        font-size: 38px;
+    }
+    .copyright p {
+        font-size: 17px;
+    }
+    .border_left {
+        border-left: inherit;
+        padding-left: 0px;
+    }
+    .testimonial .titlepage {
+        padding-bottom: 0;
+    }
+    .testimonial {
+        padding: 90px 0 120px 0;
+    }
+    .test_box,
+    .white_bg {
+        margin-bottom: 80px !important;
+    }
+    #myCarousel a.carousel-control-next,
+    #myCarousel a.carousel-control-prev {
+        top: 100%;
+    }
+    .white_bg {
+        margin: 0;
+    }
+    ul.social_icon {
+        padding-top: 15px;
+    }
+    .subsci_btn {
+        margin-bottom: 30px;
+        float: inherit;
+    }
+    .main_form .send_btn {
+        margin-bottom: 30px;
+    }
+    .navigation.navbar {
+        float: right;
+        display: inherit !important;
+        padding: 0;
+        width: 100%;
+        margin-top: -40px;
+    }
+    .navigation .navbar-collapse {
+        background: white;
+        padding: 20px;
+        margin-top: 65px;
+        position: absolute;
+        width: 100%;
+        z-index: 999;
+    }
+    .navigation.navbar-dark .navbar-nav .nav-link {
+        padding: 10px 0;
+        color: black;
+        text-align: center;
+    }
+    .navigation.navbar-dark .navbar-toggler {
+        float: right;
+        border: inherit;
+        margin-top: 1px;
+        padding: 0;
+        outline: inherit;
+    }
+    .navigation.navbar-dark .navbar-toggler-icon {
+        background: url(../images/menu_icon.png);
+        background-repeat: no-repeat;
+        width: 48px;
+    }
+}
+
+@media (max-width: 767px) {
+    .testimonial .col-md-3 {
+        display: none;
+    }
+
+    .inner_page .coaches_img {
+        float: none;
+        width: 100%;
+        margin: 0 0 20px 0;
+    }
+    .footer {
+        padding-top: 0;
+    }
+    ul.conta {
+        margin-bottom: 30px;
+    }
+    .infoma {
+        margin-bottom: 30px;
+    }
+}
